@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Account Management: sample work</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{--desk:#e8ecf2;--desktext:#16233b;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--desk:#10192b;--desktext:#e8ecf2;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--desk);color:var(--desktext);font:19px/1.35 "Source Sans 3",Segoe UI,Arial,sans-serif;padding:24px}
+.note{max-width:1000px;margin:0 auto 20px}
+.wrap{overflow-x:auto;margin-bottom:32px}
+.slide{--ink:#16233b;--red:#b3362b;--green:#1f6f54;width:1000px;height:750px;margin:0 auto;background:#fff;color:var(--ink);padding:48px 56px;display:flex;flex-direction:column;overflow:hidden}
+h1,h2{font-family:"Bricolage Grotesque",Arial Black,sans-serif;line-height:1.08}
+h1{font-size:64px;margin:70px 0 24px;max-width:820px}
+h2{font-size:42px;margin-bottom:8px}
+h3{font-size:24px;margin-bottom:10px}
+.sub{font-size:22px;margin-bottom:28px}
+mark{background:#ffe27a;color:inherit;padding:2px 8px;font-weight:700}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.col{border-top:6px solid var(--red);padding-top:18px}
+.col.after{border-color:var(--green)}
+.col h3{color:var(--red)}.after h3{color:var(--green)}
+ul{list-style:none}
+li{padding:11px 0;border-bottom:1px solid #d5dbe5}
+.list li{font-size:24px}
+table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid #d5dbe5;vertical-align:top}
+footer{margin-top:auto;display:flex;justify-content:space-between;font-size:17px;border-top:2px solid var(--ink);padding-top:12px}
+</style>
+</head>
+<body>
+<p class="note">Five slides at 1000 × 750. In Chrome, open DevTools, right-click a <code>section</code> in Elements, then choose “Capture node screenshot”.</p>
+
+<div class="wrap"><section class="slide" id="s1">
+<p><mark>Sample concept project</mark></p>
+<h1>Social media accounts, audited, set up and run by a written process</h1>
+<p class="sub">Worked example for Lantern &amp; Loaf, a fictional neighbourhood bakery</p>
+<ul class="list">
+<li>Profile audit with prioritised fixes</li>
+<li>Instagram and Facebook Page setup</li>
+<li>Monthly management SOP with QA and handoff</li>
+</ul>
+<footer><span>Instagram, Facebook, Meta Business Suite</span><span>1 of 5</span></footer>
+</section></div>
+
+<div class="wrap"><section class="slide" id="s2">
+<h2>Profile audit</h2>
+<p class="sub">What was wrong, and the fix for each finding</p>
+<div class="cols">
+<div class="col"><h3>Before: findings</h3><ul>
+<li><b>High.</b> Bio doesn’t say what or where</li>
+<li><b>High.</b> No working contact or order link</li>
+<li><b>High.</b> Admin access held by one person</li>
+<li><b>Medium.</b> Logo is cropped in the avatar</li>
+<li><b>Medium.</b> Different names on each platform</li>
+<li><b>Low.</b> Highlights have no clear labels</li>
+</ul></div>
+<div class="col after"><h3>After: recommended fixes</h3><ul>
+<li>State product, area and next step</li>
+<li>Add one tested order link</li>
+<li>Add a second trusted admin with 2FA</li>
+<li>Export a centred square logo</li>
+<li>Use one name and matching handles</li>
+<li>Group as Menu, Hours, Orders, Visit</li>
+</ul></div>
+</div>
+<footer><span>Sample concept work. Fictional brand, no client data.</span><span>2 of 5</span></footer>
+</section></div>
+
+<div class="wrap"><section class="slide" id="s3">
+<h2>Instagram and Facebook setup</h2>
+<p class="sub">From an unfinished presence to a complete, consistent one</p>
+<div class="cols">
+<div class="col"><h3>Before</h3><ul>
+<li><b>IG name:</b> lantern_loaf_2</li>
+<li><b>Bio:</b> “we bake stuff :)”</li>
+<li><b>Account type:</b> personal</li>
+<li><b>Link:</b> none</li>
+<li><b>Facebook:</b> personal profile used for the shop</li>
+<li><b>Hours and category:</b> missing</li>
+</ul></div>
+<div class="col after"><h3>After</h3><ul>
+<li><b>IG name:</b> Lantern &amp; Loaf | Bakery</li>
+<li><b>Bio:</b> “Fresh sourdough and pastries. Baked daily. Order below.”</li>
+<li><b>Account type:</b> business</li>
+<li><b>Link:</b> order page (placeholder)</li>
+<li><b>Facebook:</b> Business Page, linked to IG</li>
+<li><b>Hours and category:</b> completed, Bakery</li>
+</ul></div>
+</div>
+<footer><span>Sample concept work. Illustrative profile text.</span><span>3 of 5</span></footer>
+</section></div>
+
+<div class="wrap"><section class="slide" id="s4">
+<h2>Monthly management SOP</h2>
+<p class="sub"><b style="color:var(--red)">Before:</b> posting when there’s time, no approvals.<br><b style="color:var(--green)">After:</b> a repeatable cycle with a named owner and proof.</p>
+<table>
+<tr><th>When</th><th>Task</th><th>Owner</th><th>Proof</th></tr>
+<tr><td>Week 0</td><td>Plan the content calendar</td><td>Manager</td><td>Calendar</td></tr>
+<tr><td>Week 0</td><td>Approve posts and captions</td><td>Client</td><td>Sign-off</td></tr>
+<tr><td>Daily (workdays)</td><td>Check inbox and comments, escalate complaints</td><td>Manager</td><td>Inbox log</td></tr>
+<tr><td>Weekly</td><td>Schedule in Meta Business Suite</td><td>Manager</td><td>Scheduler view</td></tr>
+<tr><td>Weekly</td><td>Check links, hours and Page info</td><td>Manager</td><td>Checklist</td></tr>
+<tr><td>Month end</td><td>Report work done, issues and next actions</td><td>Manager</td><td>Report</td></tr>
+<tr><td>Month end</td><td>Review who has access</td><td>Both</td><td>Access list</td></tr>
+</table>
+<footer><span>Sample concept SOP. Timing is agreed per client.</span><span>4 of 5</span></footer>
+</section></div>
+
+<div class="wrap"><section class="slide" id="s5">
+<h2>Quality check and handoff</h2>
+<p class="sub">What gets checked, and what you keep</p>
+<div class="cols">
+<div class="col after"><h3>Before delivery</h3><ul>
+<li>Links open on a phone</li>
+<li>Name, bio and logo match</li>
+<li>Spelling and hours confirmed</li>
+<li>Two admins, 2FA switched on</li>
+<li>No private data in screenshots</li>
+</ul></div>
+<div class="col after"><h3>You receive</h3><ul>
+<li>Audit report</li>
+<li>Updated profile copy and image files</li>
+<li>Content calendar and SOP</li>
+<li>Access and ownership checklist</li>
+<li>Next-30-days action list</li>
+</ul></div>
+</div>
+<p class="sub" style="margin-top:36px"><mark>Your accounts stay yours.</mark> Access is by role invitation wherever the platform supports it.</p>
+<footer><span>Sample concept work</span><span>5 of 5</span></footer>
+</section></div>
+</body>
+</html>
